@@ -1,0 +1,11 @@
+{
+  "name": "working-heat-themes",
+  "owner": { "name": "Broughsef87" },
+  "plugins": [
+    {
+      "name": "working-heat",
+      "source": "./",
+      "description": "Restyles Claude in charcoal, ember and warm off-white over hammered steel."
+    }
+  ]
+}
