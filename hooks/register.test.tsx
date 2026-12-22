@@ -19,16 +19,17 @@ test('the look is set once, whole', async ($, on) => {
   })
   await $.session.start({ cwd: '/', surface: 'desktop', isInteractive: true })
   expect(sets.length).toBe(1)
+  expect((sets[0] as { style?: unknown }).style).toBeDefined()
 })
 
-test('the steel is drawn on desktop and mobile', async $ => {
+test('the grid is drawn on desktop and mobile', async $ => {
   for (const surface of ['desktop', 'mobile'] as const) {
     const ui = await $.ui.mount({
       plugin: 'working-heat',
       surface,
       component: 'Backdrop',
       requestId: 'b',
-      props: { scene: 'hammered-steel', plugin: 'working-heat', glass: false },
+      props: { scene: 'drafting-grid', plugin: 'working-heat', glass: false },
     })
     expect(await ui.find({ type: 'Svg' })).toBeDefined()
     await ui.unmount()

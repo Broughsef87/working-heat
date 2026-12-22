@@ -1,12 +1,12 @@
 # Working Heat
 
-A theme for Claude: charcoal, ember orange and warm off-white over hammered steel, with a bar that glows at its tip.
+The Forge Agency look for Claude: near-black ink or cream paper, a faint gold drafting grid, and your messages drawn as job tickets.
 
-![Mock-up of the theme](preview.png)
+![Mock-up of the theme in dark and light](preview.png)
 
 *A mock-up, not a screenshot.*
 
-It restyles Claude Code sessions in the Claude desktop and mobile apps: the background, colors, message bubbles and headings. It is always dark. The terminal and code editors do not draw themes, and permission prompts keep Claude's own look. It changes nothing about how Claude works.
+It restyles Claude Code sessions in the Claude desktop and mobile apps, and follows the app's light or dark setting. Job-ticket messages and text styling show on desktop only. The terminal and code editors do not draw themes, and permission prompts keep Claude's own look. It changes nothing about how Claude works.
 
 ## Install
 
@@ -34,4 +34,4 @@ To go back to Claude's normal look, turn the plugin off or remove it, then start
 
 ## Change it
 
-The colors and message styles are in `hooks/register.tsx`. The steel is drawn in `hooks/scene.ts`.
+The colors and message styles are in `hooks/register.tsx`. The grid is drawn in `hooks/scene.ts`.
